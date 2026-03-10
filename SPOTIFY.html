@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Your favourite music is here</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="SPOTIFY.css" />
+
+    <!-- Font Awesome -->
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li class="brand"><img src="lo.png" alt="Spotify logo" />Spotify</li>
+            <li id="homeBtn">Home</li>
+            <li id="aboutBtn">About</li>
+            <!-- add class signup-btn so CSS targets it -->
+            <li><button id="signupBtn" class="signup-btn">Signup</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="songList">
+            <h1>Best of NCS - No Copyright Sounds (Trial) — get many music please login</h1>
+            <div class="songItemContainer">
+                <!-- ten song items -->
+                <div class="songItem">
+                    <img src="" alt="cover" />
+                    <span class="songName">Title</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">03:21 <i id="0" class="far songItemPlay fa-play-circle"></i></span>
+                    </span>
+                </div>
+
+                <div class="songItem">
+                    <img src="" alt="cover" />
+                    <span class="songName">Title</span>
+                    <span class="songlistplay">
+                        <span class="timestamp">05:31 <i id="1" class="far songItemPlay fa-play-circle"></i></span>
+                    </span>
+                </div>
+
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">04:24 <i id="2" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">04:18 <i id="3" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">05:14 <i id="4" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">04:01 <i id="5" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">04:00 <i id="6" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">03:55 <i id="7" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">04:08 <i id="8" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+                <div class="songItem"><img src="" alt="cover" /><span class="songName">Title</span><span class="songlistplay"><span class="timestamp">05:10 <i id="9" class="far songItemPlay fa-play-circle"></i></span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="songBanner"></div>
+    </div>
+
+    <div class="bottom">
+        <input type="range" id="myProgressBar" min="0" value="0" max="100" />
+        <div class="timeSection">
+            <span id="currentTime">00:00</span> / <span id="totalTime">00:00</span>
+        </div>
+
+        <div class="icons">
+            <i class="fas fa-3x fa-step-backward" id="previous"></i>
+            <i class="far fa-3x fa-play-circle" id="masterPlay"></i>
+            <i class="fas fa-3x fa-step-forward" id="next"></i>
+        </div>
+
+        <div class="songInfo">
+            <img src="playing.gif" width="42" alt="playing" id="gif" />
+            <span id="masterSongName">Warriyo - Mortals [NCS Release]</span>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeLogin">&times;</span>
+            <h2>Login</h2>
+            <input type="text" id="username" placeholder="Username" />
+            <input type="password" id="password" placeholder="Password" />
+            <button id="loginBtn">Login</button>
+            <p>Don't have an account? <span id="goToSignup" class="link-text">Sign Up</span></p>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span id="closeSignup" class="close">&times;</span>
+            <h2>Signup</h2>
+            <input type="text" id="newUsername" placeholder="New Username">
+            <input type="text" id="gmail" placeholder="gmail" />
+            <input type="password" id="newPassword" placeholder="New Password">
+            <button id="signupSubmit">Signup</button>
+        </div>
+    </div>
+
+    <!-- Rate Us Modal -->
+    <div id="rateModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeRate">&times;</span>
+            <h2>Rate Us ⭐</h2>
+            <div class="rate-stars">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+            </div>
+            <button id="submitRate">Submit</button>
+        </div>
+    </div>
+
+    <script src="SPOTIFY.JS"></script>
+</body>
+
+</html>

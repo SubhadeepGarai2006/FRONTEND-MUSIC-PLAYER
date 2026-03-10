@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Varela+Round&display=swap');
+body {
+    background-color: antiquewhite;
+    font-family: 'Ubuntu', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    list-style-type: none;
+    height: 65px;
+    background-color: black;
+    color: white;
+}
+
+nav ul li {
+    padding: 0 12px;
+}
+
+.brand img {
+    width: 44px;
+    padding-right: 8px;
+    vertical-align: middle;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-weight: bolder;
+    font-size: 1.3rem;
+}
+
+.container {
+    min-height: 72vh;
+    background-color: black;
+    color: white;
+    font-family: 'Varela Round', sans-serif;
+    display: flex;
+    margin: 23px auto;
+    width: 70%;
+    border-radius: 12px;
+    padding: 34px;
+    background-image: url('bg.jpg');
+    gap: 20px;
+}
+
+.bottom {
+    position: sticky;
+    bottom: 0;
+    height: 130px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.icons {
+    margin-top: 40px;
+}
+
+.icons i {
+    cursor: pointer;
+    margin: 0 12px;
+}
+
+.timeSection {
+    color: white;
+    font-family: 'Varela Round', sans-serif;
+    margin-top: 8px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+#myProgressBar {
+    width: 80vw;
+    cursor: pointer;
+    accent-color: #1DB954;
+}
+
+.songItemContainer {
+    margin-top: 24px;
+    width: 100%;
+}
+
+.songItem {
+    height: 50px;
+    display: flex;
+    background-color: white;
+    color: black;
+    margin: 12px 0;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 34px;
+    padding: 0 12px;
+}
+
+.songItem img {
+    width: 43px;
+    margin-right: 12px;
+    border-radius: 8px;
+}
+
+.songItem .songName {
+    flex: 1;
+    margin-left: 8px;
+}
+
+.timestamp {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.songInfo {
+    position: absolute;
+    left: 10vw;
+    font-family: 'Varela Round', sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.songInfo img {
+    opacity: 0;
+    transition: opacity 0.4s ease-in;
+}
+
+@media only screen and (max-width: 1100px) {
+    .container {
+        width: 95%;
+        padding: 20px;
+        flex-direction: column;
+    }
+    #myProgressBar {
+        width: 95vw;
+    }
+}
+
+
+/* ===== Modal Styling ===== */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 20px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    color: black;
+}
+
+.modal-content input,
+.modal-content button {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.close {
+    color: red;
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+/* Rate stars */
+
+.rate-stars {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    font-size: 25px;
+    color: #ccc;
+}
+
+.rate-stars i:hover,
+.rate-stars i.active {
+    color: gold;
+    cursor: pointer;
+}
+
+.modal-content button:hover {
+    cursor: pointer;
+}
+
+#aboutBtn {
+    cursor: pointer;
+}
+
+#homeBtn {
+    cursor: pointer;
+}
+
+
+/* small helper classes used earlier */
+
+.switch-text {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.link-text {
+    color: #1db954;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* SIGNUP button style (applied via class="signup-btn") */
+
+.signup-btn {
+    background: linear-gradient(90deg, #1db954, #00ff88);
+    color: white;
+    font-weight: bold;
+    border: none;
+    margin: 5px;
+    padding: 8px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 0 0 10px #00ff88;
+    transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+    background: linear-gradient(90deg, #00ff88, #1db954);
+    box-shadow: 0 0 20px #00ff88, 0 0 30px #1db954;
+    transform: scale(1.05);
+}
